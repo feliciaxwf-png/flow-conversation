@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Conversation"
+  short_description: "Practice relational flow with warmth, slope, and boundaries"
+  default_prompt: "Use $flow-conversation to help me enter a grounded, light, boundary-aware deep conversation."
